@@ -24,7 +24,8 @@ export function Download() {
         <M3eListAction href="/download/smos1.5.pptm" target="_blank">SmartfordOS 1.5</M3eListAction>
         <M3eListAction href="/download/smos2.0.pptm" target="_blank">SmartfordOS 2.0</M3eListAction>
         <M3eListAction href="/download/smos2.1.pptm" target="_blank">SmartfordOS 2.1</M3eListAction>
-        <M3eListAction href="/download/smos2.2.pptm" target="_blank">SmartfordOS 2.2</M3eListAction>
+        <M3eListAction href="/download/smos2.1.pptm" target="_blank">SmartfordOS 2.2</M3eListAction>
+        <M3eListAction href="/download/smos2.5.pptm" target="_blank">SmartfordOS 2.5</M3eListAction>
       </M3eActionList>
     </div>
   )

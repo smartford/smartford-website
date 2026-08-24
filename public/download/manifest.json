@@ -30,8 +30,13 @@
     "isBeta": false
   },
   {
-    "fileName": "smos2.2.pptm",
+    "fileName": "smos2.1.pptm",
     "version": "2.2",
+    "isBeta": false
+  },
+  {
+    "fileName": "smos2.5.pptm",
+    "version": "2.5",
     "isBeta": false
   }
 ]
